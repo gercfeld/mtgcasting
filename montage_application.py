@@ -255,7 +255,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = ("Добро пожаловать в анкетницу бота «Коробочка спокойствия»!\n\n"
             "Чтобы стать Монтажёром бота, вам нужно будет ответить на вопросы, которые задаст вам бот. "
             "Если вы готовы, нажмите на кнопку под сообщением.\n\n"
-            f"Возникли проблемы или вы не согласны с решением? Напишите {CONTACT_USERNAME}")
+            f"Возникли проблемы или вы не согласны с решением? Напишите {CONTACT_USERNAME} \n\n"
+            "Создано и поддерживается Codegram Team (#Люциус)")
     kb = InlineKeyboardMarkup([[InlineKeyboardButton("✅ Я готов(а)", callback_data="form_start")]])
     await update.message.reply_text(text, reply_markup=kb)
 
