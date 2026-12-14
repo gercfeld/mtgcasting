@@ -14,7 +14,7 @@ ADMIN_CHAT_ID = -1005621391955
 
 CONTACT_USERNAME = "@Lucius_korobochka_bot"
 DB_PATH = "applications.sqlite3"
-BAN_DAYS = 1
+BAN_DAYS = 7
 
 if not BOT_TOKEN:
     raise ValueError("Не задан BOT_TOKEN!")
